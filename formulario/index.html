@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="Mario Cruz Rivera">
+    <meta name="description" content="Formularios de la Actividad 5">
+    <meta name="keywords" content="Formularios, inscripcion, club informatica">
+    <title>Formularios - Practicas Mario</title>
+</head>
+<body>
+
+<header>
+    <h1>Actividad 5 - Formularios</h1>
+</header>
+
+<nav>
+    <a href="../index.html">Volver al menú principal</a>
+</nav>
+
+<main>
+
+    <h2>HOJA DE INSCRIPCION</h2>
+    <h3>EN LOS CICLOS FORMATIVOS DE GRADO SUPERIOR</h3>
+
+    <form>
+        <fieldset>
+            <legend>Datos Personales</legend>
+            Nombre<br>
+            <input type="text" name="nombre"><br><br>
+            Apellidos<br>
+            <input type="text" name="apellidos"><br><br>
+            DNI<br>
+            <input type="text" name="dni"><br><br>
+            Localidad de Nacimiento<br>
+            <input type="text" name="localidad"><br><br>
+            Provincia:<br>
+            <select name="provincia">
+                <option>Huelva</option>
+                <option>Córdoba</option>
+                <option>Sevilla</option>
+                <option>Málaga</option>
+                <option>Cádiz</option>
+                <option>Jaén</option>
+                <option>Granada</option>
+                <option>Almería</option>
+            </select><br><br>
+            Fecha de Nacimiento<br>
+            <input type="date" name="fecha"><br><br>
+            Dirección<br>
+            <input type="text" name="direccion" size="40"><br><br>
+            Código Postal:<br>
+            <input type="text" name="cp">
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>Forma de Acceso</legend>
+            <input type="radio" name="acceso"> Directo<br>
+            <input type="radio" name="modalidad"> Bachillerato Log Modalidad <input type="text" name="texto_bach"><br>
+            <input type="radio" name="modalidad"> Experimental<br>
+            <input type="radio" name="modalidad"> COU Opción <input type="text" name="texto_cou"><br>
+            <input type="radio" name="modalidad"> FP2<br>
+            <input type="radio" name="modalidad"> Otros (especifique) <input type="text" name="texto_otros"><br>
+            <input type="radio" name="acceso"> Prueba Libre
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>Documentos Adjuntados</legend>
+            <input type="checkbox" name="fotocopia_dni"> Fotocopia DNI
+            <input type="checkbox" name="certificado"> Certificado Académico<br>
+            <input type="checkbox" name="otros_doc"> Otros documentos (especifique) <input type="text" name="texto_doc">
+        </fieldset>
+
+        <br>
+        <input type="submit" value="Enviar Solicitud">
+        <input type="reset" value="Limpiar datos">
+    </form>
+
+    <hr>
+
+    <h2>Rellena el siguiente cuestionario para formar parte del club de "Amigos de la informática"</h2>
+
+    <form>
+        <fieldset>
+            <legend>Datos personales</legend>
+            Nombre: <input type="text" name="nombre_club"><br><br>
+            Domicilio: <input type="text" name="domicilio" placeholder="calle, numero y localidad" size="35"><br><br>
+            País de origen: 
+            <select name="pais">
+                <option>España</option>
+                <option>Portugal</option>
+                <option>Francia</option>
+            </select><br><br>
+            Fecha de nacimiento: <input type="date" name="fecha_nac"><br><br>
+            Correo electrónico: <input type="email" name="correo"><br><br>
+            Teléfono: <input type="tel" name="telefono"><br><br>
+            Estado civil: 
+            <input type="radio" name="estado"> Solter@
+            <input type="radio" name="estado" checked> Casad@
+            <input type="radio" name="estado"> Separad@
+            <input type="radio" name="estado"> Viud@<br><br>
+            Sexo: 
+            <input type="radio" name="sexo"> Hombre
+            <input type="radio" name="sexo"> Mujer
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>Otra información de interés</legend>
+            Seleccione los componentes electrónicos con los que habitualmente trabajas:<br>
+            <select name="componentes" size="4" multiple>
+                <option>Móvil</option>
+                <option>Tablet</option>
+                <option>Ordenador</option>
+                <option>Ebook</option>
+            </select><br><br>
+
+            Seleccione tus actividades favoritas:<br>
+            <input type="checkbox" name="act1"> Hacer deporte
+            <input type="checkbox" name="act2"> Salir con mis amigos
+            <input type="checkbox" name="act3"> Ver series, pelis,...<br>
+            <input type="checkbox" name="act4"> Realizar rutas de senderiso
+            <input type="checkbox" name="act5"> Ir al cine
+            <input type="checkbox" name="act6"> Escuchar música<br><br>
+
+            Explique brevemente el motivo por el que desea ingresar en nuestro club:<br>
+            <textarea name="motivo" rows="4" cols="50"></textarea><br><br>
+
+            Elige o escribe tu peli favorita: <input type="text" name="peli">
+        </fieldset>
+
+        <br>
+        <input type="submit" value="Enviar">
+        <input type="reset" value="Cancelar">
+    </form>
+
+</main>
+
+<footer>
+    <p>Gracias por la visita! © 2026</p>
+</footer>
+
+</body>
+</html>
