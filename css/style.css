@@ -1,0 +1,171 @@
+/* Reseteo de estilos por defecto del navegador */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Estructura del cuerpo para mantener el footer pegado abajo y fondo gris crema suave (RGB) */
+body {
+    font-family: Arial, sans-serif;
+    background-color: rgb(243, 241, 238);
+    color: rgb(45, 40, 36);
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Clase compartida para el header y el footer en tono marrón suave (OKLCH) */
+.header-footer {
+    background-color: oklch(0.38 0.04 55);
+    color: rgb(248, 246, 242);
+    text-align: center;
+    padding: 20px 15px;
+}
+
+/* Estilo con gradiente en la misma tonalidad para el nombre del alumno usando su ID */
+#nombre-alumno {
+    font-size: 2rem;
+    background: linear-gradient(90deg, rgb(255, 245, 230), oklch(0.84 0.07 70), rgb(245, 230, 210));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+/* Barra de navegación pegada al header en un tono ligeramente más oscuro (RGB) */
+nav {
+    background-color: rgb(74, 58, 46);
+    text-align: center;
+    padding: 10px 15px;
+}
+
+/* Estilo de los enlaces del menú de navegación */
+nav a {
+    color: rgb(250, 248, 245);
+    text-decoration: none;
+    margin: 0 16px;
+    font-size: 0.95rem;
+    font-weight: bold;
+}
+
+/* Efecto suave al pasar el ratón por encima de los enlaces */
+nav a:hover {
+    color: oklch(0.84 0.07 70);
+}
+
+/* Tarjeta blanca ancha y centrada igual que en el diseño de referencia */
+main {
+    width: 92%;
+    max-width: 1200px;
+    margin: 25px auto;
+    background-color: rgb(255, 255, 255);
+    padding: 35px 25px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+/* Título principal dentro de la tarjeta blanca */
+main h2 {
+    margin-bottom: 12px;
+    font-size: 1.5rem;
+    color: rgb(45, 40, 36);
+}
+
+/* Párrafo descriptivo debajo del título */
+main p {
+    margin-bottom: 22px;
+    color: rgb(85, 78, 72);
+}
+
+/* Imagen centrada con tamaño controlado */
+.imagen-portada {
+    width: 100%;
+    max-width: 480px;
+    height: auto;
+    border-radius: 6px;
+    display: block;
+    margin: 0 auto;
+}
+
+/* Empuja el footer al fondo de la pantalla */
+footer {
+    margin-top: auto;
+    font-size: 0.85rem;
+}
+
+
+
+
+
+/* Estilos generales de la tabla del horario */
+table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 6px;
+    margin: 20px auto;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+/* Estilo del título de la tabla */
+caption {
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: rgb(30, 41, 59);
+}
+
+/* Estilo para las cabeceras de los días y la hora */
+th {
+    background-color: rgb(226, 232, 240);
+    color: rgb(30, 41, 59);
+    padding: 12px;
+    border-radius: 4px;
+}
+
+/* Estilo base para todas las celdas del horario */
+td {
+    padding: 12px;
+    border-radius: 4px;
+    color: rgb(30, 41, 59);
+    border: none;
+}
+
+/* Color pastel azul suave (RGB) para Servicios en Red */
+.servicios {
+    background-color: rgb(219, 234, 254);
+}
+
+/* Color pastel verde menta suave (RGB) para Sistemas Operativos */
+.sistemas {
+    background-color: rgb(209, 250, 229);
+}
+
+/* Color pastel lavanda suave (OKLCH) para Desarrollo Web */
+.desarrollo {
+    background-color: oklch(0.91 0.05 290);
+}
+
+/* Color pastel melocotón suave (OKLCH) para Seguridad Informática */
+.seguridad {
+    background-color: oklch(0.91 0.06 35);
+}
+
+/* Color pastel amarillo crema suave (OKLCH) para Aplicaciones Web */
+.aplicaciones {
+    background-color: oklch(0.95 0.06 95);
+}
+
+/* Color gris neutro suave (RGB) para la franja del Recreo */
+.recreo {
+    background-color: rgb(241, 245, 249);
+    letter-spacing: 2px;
+}
+
+/* Estilo para el pie de la tabla */
+tfoot td {
+    background-color: rgb(248, 250, 252);
+    font-size: 0.9rem;
+    color: rgb(71, 85, 105);
+}
