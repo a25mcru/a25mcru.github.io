@@ -1,3 +1,294 @@
+/* ========================================================= */
+/* ESTILOS FORMULARIO 1: HOJA DE INSCRIPCIÓN GRADO SUPERIOR  */
+/* ========================================================= */
+
+/* Contenedor centrado del primer formulario */
+.form-inscripcion {
+    max-width: 780px;
+    margin: 20px auto;
+    text-align: left;
+    font-family: "Times New Roman", serif;
+}
+
+/* Título principal del formulario de inscripción */
+.titulo-inscripcion {
+    text-align: center;
+    font-family: "Comic Sans MS", Arial, sans-serif;
+    font-size: 1.35rem;
+    margin-bottom: 18px;
+    color: rgb(35, 39, 42);
+}
+
+/* Estilo común de las etiquetas legend con caja clara y borde discreto */
+.legend-caja {
+    background-color: rgb(250, 250, 248);
+    border: 1px solid rgb(90, 98, 106);
+    padding: 2px 8px;
+    font-size: 0.95rem;
+    color: rgb(35, 39, 42);
+}
+
+/* Bloque verde salvia apagado para Datos Personales */
+.fs-datos-personales {
+    background-color: rgb(198, 214, 203);
+    border: 1px solid rgb(105, 126, 112);
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+/* Cuadrícula de 3 columnas para los campos de Datos Personales */
+.grid-datos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px 15px;
+}
+
+/* Alineación vertical de etiqueta e input dentro de cada campo */
+.campo {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Campo Dirección que ocupa dos columnas */
+.campo-ancho {
+    grid-column: span 2;
+}
+
+/* Estilo de los inputs y desplegables del formulario de inscripción */
+.form-inscripcion input[type="text"],
+.form-inscripcion input[type="date"],
+.form-inscripcion select {
+    padding: 3px 5px;
+    border: 1px solid rgb(140, 148, 155);
+    background-color: rgb(255, 255, 255);
+    color: rgb(30, 30, 30);
+    margin-top: 3px;
+}
+
+/* Bloque azul pizarra suave para Forma de Acceso */
+.fs-forma-acceso {
+    background-color: rgb(199, 213, 226);
+    border: 1px solid rgb(105, 124, 142);
+    padding: 15px 25px;
+    margin-bottom: 15px;
+}
+
+/* Lista vertical de opciones de Forma de Acceso */
+.grupo-acceso {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+/* Sangría a la derecha para las subopciones de acceso directo */
+.sub-acceso {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    margin-left: 35px;
+}
+
+/* Bloque arena cálida suave para Documentos Adjuntados */
+.fs-documentos {
+    background-color: rgb(224, 210, 193);
+    border: 1px solid rgb(138, 120, 99);
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+/* Filas de casillas en Documentos Adjuntados */
+.fila-docs {
+    display: flex;
+    gap: 25px;
+    margin-bottom: 8px;
+}
+
+/* Contenedor centrado para los botones del primer formulario */
+.botones-inscripcion {
+    text-align: center;
+    margin-top: 10px;
+}
+
+/* Estilo de los botones de enviar y limpiar */
+.botones-inscripcion input {
+    padding: 5px 12px;
+    margin: 0 5px;
+    background-color: rgb(238, 240, 242);
+    border: 1px solid rgb(130, 136, 142);
+    color: rgb(35, 39, 42);
+    cursor: pointer;
+}
+
+/* Línea separadora entre ambos formularios */
+.separador-forms {
+    margin: 40px 0;
+    border: none;
+    border-top: 2px solid rgb(205, 208, 212);
+}
+
+/* ========================================================= */
+/* ESTILOS FORMULARIO 2: CLUB AMIGOS DE LA INFORMÁTICA       */
+/* ========================================================= */
+
+/* Contenedor centrado del segundo formulario */
+.form-club {
+    max-width: 720px;
+    margin: 20px auto;
+    text-align: left;
+    font-family: "Times New Roman", serif;
+}
+
+/* Título del cuestionario del club */
+.titulo-club {
+    text-align: center;
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+    color: rgb(40, 44, 48);
+}
+
+/* Bloque verde bosque apagado con esquinas redondeadas y sombra para Datos personales */
+.fs-club-datos {
+    background-color: rgb(166, 191, 173);
+    border: none;
+    border-radius: 35px 0 35px 0;
+    padding: 25px 30px;
+    margin-bottom: 25px;
+    box-shadow: 8px 8px 15px rgba(166, 191, 173, 0.55);
+}
+
+/* Bloque menta grisácea suave con esquinas redondeadas y sombra para Otra información */
+.fs-club-otra {
+    background-color: rgb(206, 222, 210);
+    border: none;
+    border-radius: 35px 0 35px 0;
+    padding: 25px 30px;
+    margin-bottom: 20px;
+    box-shadow: 8px 8px 15px rgba(206, 222, 210, 0.65);
+}
+
+/* Etiquetas legend en cursiva alineadas a la derecha dentro de los bloques del club */
+.legend-club {
+    font-style: italic;
+    font-size: 0.95rem;
+    text-align: right;
+    width: 100%;
+    padding-right: 10px;
+    margin-bottom: 10px;
+    color: rgb(32, 44, 36);
+}
+
+/* Filas alineadas del primer bloque del club */
+.fila-club {
+    display: flex;
+    align-items: center;
+    margin-bottom: 8px;
+}
+
+/* Etiquetas en negrita alineadas a la derecha */
+.fila-club > label {
+    width: 150px;
+    text-align: right;
+    font-weight: bold;
+    color: rgb(32, 44, 36);
+    margin-right: 10px;
+}
+
+/* Anchos específicos para los campos de texto del club */
+.input-largo {
+    width: 380px;
+    padding: 3px;
+}
+
+/* Ancho medio para el correo electrónico */
+.input-medio {
+    width: 220px;
+    padding: 3px;
+}
+
+/* Ancho corto para el teléfono */
+.input-corto {
+    width: 130px;
+    padding: 3px;
+}
+
+/* Opciones de radio en una sola línea */
+.opciones-linea {
+    display: flex;
+    gap: 12px;
+}
+
+/* Fila para el texto y el desplegable múltiple de componentes */
+.fila-componentes {
+    display: flex;
+    align-items: flex-end;
+    gap: 10px;
+    margin-bottom: 18px;
+    font-weight: bold;
+    color: rgb(32, 44, 36);
+}
+
+/* Estilo de negrita para los enunciados del segundo bloque */
+.etiqueta-negrita {
+    font-weight: bold;
+    color: rgb(32, 44, 36);
+    display: block;
+    margin-bottom: 6px;
+}
+
+/* Cuadrícula de 3 columnas para las actividades favoritas */
+.grid-actividades {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 6px 10px;
+    margin-bottom: 18px;
+}
+
+/* Estilo del área de texto para el motivo */
+.bloque-motivo textarea {
+    width: 100%;
+    padding: 6px;
+    margin-bottom: 18px;
+}
+
+/* Fila final para la película favorita */
+.bloque-peli {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Estilo del input de película favorita */
+.bloque-peli input {
+    width: 220px;
+    padding: 3px;
+}
+
+/* Contenedor centrado para los botones del formulario del club */
+.botones-club {
+    text-align: center;
+    margin-top: 15px;
+}
+
+/* Estilo de los botones Enviar y Cancelar del club */
+.botones-club input {
+    padding: 6px 16px;
+    margin: 0 8px;
+    background-color: rgb(238, 242, 239);
+    border: 1px solid rgb(118, 138, 124);
+    color: rgb(32, 44, 36);
+    cursor: pointer;
+}
+
+
+
+
+
+
+
+
+
+
+
 /* Reseteo de estilos por defecto del navegador */
 * {
     margin: 0;
