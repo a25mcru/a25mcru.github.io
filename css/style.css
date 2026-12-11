@@ -1,426 +1,194 @@
-/* ========================================================= */
-/* ESTILOS FORMULARIO 1: HOJA DE INSCRIPCIÓN GRADO SUPERIOR  */
-/* ========================================================= */
-
-/* Contenedor centrado del primer formulario */
-.form-inscripcion {
-    max-width: 780px;
-    margin: 20px auto;
-    text-align: left;
-    font-family: "Times New Roman", serif;
-}
-
-/* Título principal del formulario de inscripción */
-.titulo-inscripcion {
-    text-align: center;
-    font-family: "Comic Sans MS", Arial, sans-serif;
-    font-size: 1.35rem;
-    margin-bottom: 18px;
-    color: rgb(35, 39, 42);
-}
-
-/* Estilo común de las etiquetas legend con caja clara y borde discreto */
-.legend-caja {
-    background-color: rgb(250, 250, 248);
-    border: 1px solid rgb(90, 98, 106);
-    padding: 2px 8px;
-    font-size: 0.95rem;
-    color: rgb(35, 39, 42);
-}
-
-/* Bloque verde salvia apagado para Datos Personales */
-.fs-datos-personales {
-    background-color: rgb(198, 214, 203);
-    border: 1px solid rgb(105, 126, 112);
-    padding: 15px;
-    margin-bottom: 15px;
-}
-
-/* Cuadrícula de 3 columnas para los campos de Datos Personales */
-.grid-datos {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 10px 15px;
-}
-
-/* Alineación vertical de etiqueta e input dentro de cada campo */
-.campo {
-    display: flex;
-    flex-direction: column;
-}
-
-/* Campo Dirección que ocupa dos columnas */
-.campo-ancho {
-    grid-column: span 2;
-}
-
-/* Estilo de los inputs y desplegables del formulario de inscripción */
-.form-inscripcion input[type="text"],
-.form-inscripcion input[type="date"],
-.form-inscripcion select {
-    padding: 3px 5px;
-    border: 1px solid rgb(140, 148, 155);
-    background-color: rgb(255, 255, 255);
-    color: rgb(30, 30, 30);
-    margin-top: 3px;
-}
-
-/* Bloque azul pizarra suave para Forma de Acceso */
-.fs-forma-acceso {
-    background-color: rgb(199, 213, 226);
-    border: 1px solid rgb(105, 124, 142);
-    padding: 15px 25px;
-    margin-bottom: 15px;
-}
-
-/* Lista vertical de opciones de Forma de Acceso */
-.grupo-acceso {
-    display: flex;
-    flex-direction: column;
-    gap: 5px;
-}
-
-/* Sangría a la derecha para las subopciones de acceso directo */
-.sub-acceso {
-    display: flex;
-    flex-direction: column;
-    gap: 5px;
-    margin-left: 35px;
-}
-
-/* Bloque arena cálida suave para Documentos Adjuntados */
-.fs-documentos {
-    background-color: rgb(224, 210, 193);
-    border: 1px solid rgb(138, 120, 99);
-    padding: 15px;
-    margin-bottom: 15px;
-}
-
-/* Filas de casillas en Documentos Adjuntados */
-.fila-docs {
-    display: flex;
-    gap: 25px;
-    margin-bottom: 8px;
-}
-
-/* Contenedor centrado para los botones del primer formulario */
-.botones-inscripcion {
-    text-align: center;
-    margin-top: 10px;
-}
-
-/* Estilo de los botones de enviar y limpiar */
-.botones-inscripcion input {
-    padding: 5px 12px;
-    margin: 0 5px;
-    background-color: rgb(238, 240, 242);
-    border: 1px solid rgb(130, 136, 142);
-    color: rgb(35, 39, 42);
-    cursor: pointer;
-}
-
-/* Línea separadora entre ambos formularios */
-.separador-forms {
-    margin: 40px 0;
-    border: none;
-    border-top: 2px solid rgb(205, 208, 212);
-}
-
-/* ========================================================= */
-/* ESTILOS FORMULARIO 2: CLUB AMIGOS DE LA INFORMÁTICA       */
-/* ========================================================= */
-
-/* Contenedor centrado del segundo formulario */
-.form-club {
-    max-width: 720px;
-    margin: 20px auto;
-    text-align: left;
-    font-family: "Times New Roman", serif;
-}
-
-/* Título del cuestionario del club */
-.titulo-club {
-    text-align: center;
-    font-size: 1.2rem;
-    margin-bottom: 20px;
-    color: rgb(40, 44, 48);
-}
-
-/* Bloque verde bosque apagado con esquinas redondeadas y sombra para Datos personales */
-.fs-club-datos {
-    background-color: rgb(166, 191, 173);
-    border: none;
-    border-radius: 35px 0 35px 0;
-    padding: 25px 30px;
-    margin-bottom: 25px;
-    box-shadow: 8px 8px 15px rgba(166, 191, 173, 0.55);
-}
-
-/* Bloque menta grisácea suave con esquinas redondeadas y sombra para Otra información */
-.fs-club-otra {
-    background-color: rgb(206, 222, 210);
-    border: none;
-    border-radius: 35px 0 35px 0;
-    padding: 25px 30px;
-    margin-bottom: 20px;
-    box-shadow: 8px 8px 15px rgba(206, 222, 210, 0.65);
-}
-
-/* Etiquetas legend en cursiva alineadas a la derecha dentro de los bloques del club */
-.legend-club {
-    font-style: italic;
-    font-size: 0.95rem;
-    text-align: right;
-    width: 100%;
-    padding-right: 10px;
-    margin-bottom: 10px;
-    color: rgb(32, 44, 36);
-}
-
-/* Filas alineadas del primer bloque del club */
-.fila-club {
-    display: flex;
-    align-items: center;
-    margin-bottom: 8px;
-}
-
-/* Etiquetas en negrita alineadas a la derecha */
-.fila-club > label {
-    width: 150px;
-    text-align: right;
-    font-weight: bold;
-    color: rgb(32, 44, 36);
-    margin-right: 10px;
-}
-
-/* Anchos específicos para los campos de texto del club */
-.input-largo {
-    width: 380px;
-    padding: 3px;
-}
-
-/* Ancho medio para el correo electrónico */
-.input-medio {
-    width: 220px;
-    padding: 3px;
-}
-
-/* Ancho corto para el teléfono */
-.input-corto {
-    width: 130px;
-    padding: 3px;
-}
-
-/* Opciones de radio en una sola línea */
-.opciones-linea {
-    display: flex;
-    gap: 12px;
-}
-
-/* Fila para el texto y el desplegable múltiple de componentes */
-.fila-componentes {
-    display: flex;
-    align-items: flex-end;
-    gap: 10px;
-    margin-bottom: 18px;
-    font-weight: bold;
-    color: rgb(32, 44, 36);
-}
-
-/* Estilo de negrita para los enunciados del segundo bloque */
-.etiqueta-negrita {
-    font-weight: bold;
-    color: rgb(32, 44, 36);
-    display: block;
-    margin-bottom: 6px;
-}
-
-/* Cuadrícula de 3 columnas para las actividades favoritas */
-.grid-actividades {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 6px 10px;
-    margin-bottom: 18px;
-}
-
-/* Estilo del área de texto para el motivo */
-.bloque-motivo textarea {
-    width: 100%;
-    padding: 6px;
-    margin-bottom: 18px;
-}
-
-/* Fila final para la película favorita */
-.bloque-peli {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-}
-
-/* Estilo del input de película favorita */
-.bloque-peli input {
-    width: 220px;
-    padding: 3px;
-}
-
-/* Contenedor centrado para los botones del formulario del club */
-.botones-club {
-    text-align: center;
-    margin-top: 15px;
-}
-
-/* Estilo de los botones Enviar y Cancelar del club */
-.botones-club input {
-    padding: 6px 16px;
-    margin: 0 8px;
-    background-color: rgb(238, 242, 239);
-    border: 1px solid rgb(118, 138, 124);
-    color: rgb(32, 44, 36);
-    cursor: pointer;
-}
-
-
-
-
-
-
-
-
-
-
-
-/* Reseteo de estilos por defecto del navegador */
+/* Reseteo de márgenes, rellenos y cálculo de cajas al inicio del fichero CSS */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-/* Estructura del cuerpo para mantener el footer pegado abajo y fondo gris crema suave (RGB) */
+/* Estilo general del cuerpo con Google Fonts, tamaño en rem y fondo suave en RGB */
 body {
-    font-family: Arial, sans-serif;
-    background-color: rgb(243, 241, 238);
-    color: rgb(45, 40, 36);
+    font-family: 'Poppins', Arial, sans-serif;
+    font-size: 1rem;
+    background-color: rgb(244, 241, 236);
+    color: #2b2522;
+    line-height: 1.5;
     display: flex;
     flex-direction: column;
     min-height: 100vh;
 }
 
-/* Clase compartida para el header y el footer en tono marrón suave (OKLCH) */
+/* Clase compartida para header y footer con tono OKLCH suave y texto centrado */
 .header-footer {
-    background-color: oklch(0.38 0.04 55);
-    color: rgb(248, 246, 242);
+    background-color: oklch(0.36 0.05 45);
+    color: #fbf9f5;
     text-align: center;
-    padding: 20px 15px;
+    padding: 1.4rem 1rem;
 }
 
-/* Estilo con gradiente en la misma tonalidad para el nombre del alumno usando su ID */
-#nombre-alumno {
+/* Título principal con ID dentro de una franja con degradado marrón */
+#titulo-principal {
     font-size: 2rem;
-    background: linear-gradient(90deg, rgb(255, 245, 230), oklch(0.84 0.07 70), rgb(245, 230, 210));
-    -webkit-background-clip: text;
-    background-clip: text;
-    color: transparent;
+    color: #fbf9f5;
+    background: linear-gradient(90deg, rgb(62, 44, 34), oklch(0.52 0.06 55));
+    padding: 0.4em 1em;
+    letter-spacing: 0.03em;
 }
 
-/* Barra de navegación pegada al header en un tono ligeramente más oscuro (RGB) */
+/* Barra de navegación centrada con color en formato hexadecimal */
 nav {
-    background-color: rgb(74, 58, 46);
+    background-color: #5c493e;
+    color: #ffffff;
     text-align: center;
-    padding: 10px 15px;
+    padding: 0.75rem 1rem;
 }
 
-/* Estilo de los enlaces del menú de navegación */
+/* Enlaces del menú sin subrayado y con separación en em */
 nav a {
-    color: rgb(250, 248, 245);
+    color: #ffffff;
     text-decoration: none;
-    margin: 0 16px;
+    margin: 0 0.85em;
     font-size: 0.95rem;
-    font-weight: bold;
+    font-weight: 600;
 }
 
-/* Efecto suave al pasar el ratón por encima de los enlaces */
+/* Cambio de color suave al pasar el ratón por los enlaces del menú */
 nav a:hover {
-    color: oklch(0.84 0.07 70);
+    color: oklch(0.86 0.07 75);
 }
 
-/* Tarjeta blanca ancha y centrada igual que en el diseño de referencia */
+/* Contenedor principal centrado con modelo de cajas completo (margin, border y padding) */
 main {
-    width: 92%;
-    max-width: 1200px;
-    margin: 25px auto;
-    background-color: rgb(255, 255, 255);
-    padding: 35px 25px;
-    border-radius: 10px;
+    width: 90%;
+    max-width: 65rem;
+    margin: 2rem auto;
+    border: 2px solid rgb(196, 184, 172);
+    padding: 2rem;
+    background-color: #ffffff;
+    border-radius: 0.5rem;
+    flex: 1;
+}
+
+/* Títulos secundarios centrados con tamaño en rem */
+h2 {
     text-align: center;
-    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+    font-size: 1.45rem;
+    margin: 1rem 0 0.8rem;
+    color: oklch(0.34 0.05 45);
 }
 
-/* Título principal dentro de la tarjeta blanca */
-main h2 {
-    margin-bottom: 12px;
-    font-size: 1.5rem;
-    color: rgb(45, 40, 36);
-}
-
-/* Párrafo descriptivo debajo del título */
+/* Párrafos dentro del contenido principal con separación inferior */
 main p {
-    margin-bottom: 22px;
-    color: rgb(85, 78, 72);
+    margin-bottom: 1rem;
 }
 
-/* Imagen centrada con tamaño controlado */
-.imagen-portada {
-    width: 100%;
-    max-width: 480px;
-    height: auto;
-    border-radius: 6px;
+/* Bloque lateral de recomendaciones en la portada */
+aside {
+    background-color: oklch(0.95 0.02 65);
+    border-left: 4px solid #5c493e;
+    padding: 1rem 1.2rem;
+    margin: 1rem 0;
+    border-radius: 0.35rem;
+}
+
+/* Listas no ordenadas con cuadrado en vez de círculo y sangría en em */
+ul {
+    list-style-type: square;
+    padding-left: 1.8em;
+    margin-bottom: 1.2rem;
+}
+
+/* Separación inferior entre elementos de lista en em */
+ul li {
+    margin-bottom: 0.4em;
+}
+
+/* Listas ordenadas con sangría en em */
+ol {
+    padding-left: 1.8em;
+    margin-bottom: 1.2rem;
+}
+
+/* Separación inferior entre pasos de lista ordenada */
+ol li {
+    margin-bottom: 0.4em;
+}
+
+/* Centrado de imágenes como bloque con ancho adaptable */
+img {
     display: block;
-    margin: 0 auto;
+    max-width: 100%;
+    height: auto;
+    margin: 1.2rem auto;
+    border-radius: 0.4rem;
 }
 
-/* Empuja el footer al fondo de la pantalla */
+/* Ajuste específico de tamaño para la imagen de portada */
+.imagen-portada {
+    max-width: 30rem;
+}
+
+/* Alineación y tamaño de los iconos de Google Fonts */
+.material-symbols-outlined {
+    vertical-align: middle;
+    font-size: 1.25em;
+}
+
+/* Pie de página fijado al final con texto pequeño */
 footer {
     margin-top: auto;
     font-size: 0.85rem;
 }
 
-
-
-
-
-/* Estilos generales de la tabla del horario */
+/* Estilo general de las tablas centradas */
 table {
     width: 100%;
-    border-collapse: separate;
-    border-spacing: 6px;
-    margin: 20px auto;
-    font-family: Arial, sans-serif;
+    max-width: 58rem;
+    margin: 1.5rem auto;
+    border-collapse: collapse;
     text-align: center;
 }
 
-/* Estilo del título de la tabla */
+/* Título descriptivo de la tabla */
 caption {
-    font-size: 1.2rem;
-    font-weight: bold;
-    margin-bottom: 10px;
-    color: rgb(30, 41, 59);
+    font-weight: 600;
+    font-size: 1.1rem;
+    margin-bottom: 0.75rem;
+    color: #2b2522;
 }
 
-/* Estilo para las cabeceras de los días y la hora */
-th {
-    background-color: rgb(226, 232, 240);
-    color: rgb(30, 41, 59);
-    padding: 12px;
-    border-radius: 4px;
-}
-
-/* Estilo base para todas las celdas del horario */
+/* Celdas y encabezados de tabla con borde RGB y relleno en em */
+th,
 td {
-    padding: 12px;
-    border-radius: 4px;
-    color: rgb(30, 41, 59);
-    border: none;
+    border: 1px solid rgb(165, 155, 145);
+    padding: 0.7em 0.6em;
+    font-size: 0.95rem;
+}
+
+/* Encabezado superior de las tablas con fondo OKLCH suave */
+thead th {
+    background-color: oklch(0.45 0.05 45);
+    color: #ffffff;
+}
+
+/* Pie de tabla con fondo neutro suave en hexadecimal */
+tfoot td {
+    background-color: #efeae2;
+    font-size: 0.9rem;
+}
+
+/* Fila impar de la tabla del horario del restaurante en hexadecimal suave */
+.tabla-restaurante tbody tr:nth-child(odd) {
+    background-color: #faf7f2;
+}
+
+/* Fila par de la tabla del horario del restaurante en RGB suave */
+.tabla-restaurante tbody tr:nth-child(even) {
+    background-color: rgb(232, 238, 235);
+}
+
+/* Efecto hover al pasar el ratón por las filas del horario del restaurante */
+.tabla-restaurante tbody tr:hover {
+    background-color: oklch(0.88 0.06 85);
 }
 
 /* Color pastel azul suave (RGB) para Servicios en Red */
@@ -451,129 +219,323 @@ td {
 /* Color gris neutro suave (RGB) para la franja del Recreo */
 .recreo {
     background-color: rgb(241, 245, 249);
-    letter-spacing: 2px;
+    letter-spacing: 0.15em;
 }
 
-/* Estilo para el pie de la tabla */
-tfoot td {
-    background-color: rgb(248, 250, 252);
-    font-size: 0.9rem;
-    color: rgb(71, 85, 105);
+/* Contenedor centrado del primer formulario de inscripción */
+.form-inscripcion {
+    max-width: 48rem;
+    margin: 1.2rem auto;
+    text-align: left;
 }
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-/* ========================================================= */
-/* ESTILOS PÁGINA DE INICIO (TONOS SUAVES NO CHILLONES)     */
-/* ========================================================= */
-
-/* Reseteo de márgenes y rellenos por defecto del navegador */
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+/* Título principal del formulario de inscripción */
+.titulo-inscripcion {
+    text-align: center;
+    font-size: 1.3rem;
+    margin-bottom: 1.1rem;
+    color: #23272a;
 }
 
-/* Estilo general del cuerpo con fondo gris piedra suave (RGB) y footer abajo */
-body {
-    font-family: Arial, sans-serif;
-    background-color: rgb(236, 239, 241);
-    color: rgb(38, 50, 56);
+/* Estilo común de las etiquetas legend con caja clara y borde discreto */
+.legend-caja {
+    background-color: #fafaf8;
+    border: 1px solid rgb(90, 98, 106);
+    padding: 0.15em 0.6em;
+    font-size: 0.95rem;
+    color: #23272a;
+}
+
+/* Bloque verde salvia apagado para Datos Personales */
+.fs-datos-personales {
+    background-color: rgb(198, 214, 203);
+    border: 1px solid rgb(105, 126, 112);
+    padding: 1rem;
+    margin-bottom: 1rem;
+}
+
+/* Cuadrícula de 3 columnas para los campos de Datos Personales */
+.grid-datos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0.6rem 0.9rem;
+}
+
+/* Alineación vertical de etiqueta e input dentro de cada campo */
+.campo {
     display: flex;
     flex-direction: column;
-    min-height: 100vh;
 }
 
-/* Clase compartida para header y footer en verde pizarra suave (OKLCH) */
-.header-footer {
-    background-color: oklch(0.36 0.04 165);
-    color: rgb(245, 248, 247);
+/* Campo Dirección que ocupa dos columnas */
+.campo-ancho {
+    grid-column: span 2;
+}
+
+/* Estilo de los inputs y desplegables del formulario de inscripción */
+.form-inscripcion input[type="text"],
+.form-inscripcion input[type="date"],
+.form-inscripcion select {
+    padding: 0.25em 0.4em;
+    border: 1px solid rgb(140, 148, 155);
+    background-color: #ffffff;
+    color: #1e1e1e;
+    margin-top: 0.2rem;
+}
+
+/* Bloque azul pizarra suave para Forma de Acceso */
+.fs-forma-acceso {
+    background-color: rgb(199, 213, 226);
+    border: 1px solid rgb(105, 124, 142);
+    padding: 1rem 1.5rem;
+    margin-bottom: 1rem;
+}
+
+/* Lista vertical de opciones de Forma de Acceso */
+.grupo-acceso {
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+}
+
+/* Sangría a la derecha para las subopciones de acceso directo */
+.sub-acceso {
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+    margin-left: 2rem;
+}
+
+/* Bloque arena cálida suave para Documentos Adjuntados */
+.fs-documentos {
+    background-color: rgb(224, 210, 193);
+    border: 1px solid rgb(138, 120, 99);
+    padding: 1rem;
+    margin-bottom: 1rem;
+}
+
+/* Filas de casillas en Documentos Adjuntados */
+.fila-docs {
+    display: flex;
+    gap: 1.5rem;
+    margin-bottom: 0.5rem;
+}
+
+/* Contenedor centrado para los botones del primer formulario */
+.botones-inscripcion {
     text-align: center;
-    padding: 25px;
+    margin-top: 0.7rem;
 }
 
-/* Título con gradiente suave en la misma tonalidad usando su ID */
-#titulo {
-    background: linear-gradient(90deg, rgb(55, 85, 75), oklch(0.55 0.07 165), rgb(90, 125, 112));
-    color: rgb(255, 255, 255);
-    display: inline-block;
-    padding: 6px 22px;
-    border-radius: 6px;
+/* Estilo de los botones de enviar y limpiar */
+.botones-inscripcion input {
+    padding: 0.4em 0.9em;
+    margin: 0 0.3em;
+    background-color: #eef0f2;
+    border: 1px solid rgb(130, 136, 142);
+    color: #23272a;
+    cursor: pointer;
 }
 
-/* Barra de navegación en tono verde-gris suave (RGB) */
-nav {
-    background-color: rgb(78, 107, 97);
-    color: rgb(248, 250, 249);
+/* Línea separadora entre ambos formularios */
+.separador-forms {
+    margin: 2.5rem 0;
+    border: none;
+    border-top: 2px solid rgb(205, 208, 212);
+}
+
+/* Contenedor centrado del segundo formulario del club */
+.form-club {
+    max-width: 45rem;
+    margin: 1.2rem auto;
+    text-align: left;
+}
+
+/* Título del cuestionario del club */
+.titulo-club {
     text-align: center;
-    padding: 10px;
+    font-size: 1.2rem;
+    margin-bottom: 1.2rem;
+    color: #282c30;
 }
 
-/* Enlaces del menú de navegación */
-nav a {
-    color: rgb(255, 255, 255);
-    text-decoration: none;
-    margin: 0 10px;
-    font-weight: bold;
+/* Bloque verde bosque apagado con esquinas redondeadas y sombra para Datos personales */
+.fs-club-datos {
+    background-color: rgb(166, 191, 173);
+    border: none;
+    border-radius: 2rem 0 2rem 0;
+    padding: 1.5rem 1.8rem;
+    margin-bottom: 1.5rem;
+    box-shadow: 8px 8px 15px rgba(166, 191, 173, 0.55);
 }
 
-/* Tarjeta principal con fondo crema/salvia muy suave y texto oscuro legible (OKLCH) */
-main {
-    background-color: oklch(0.95 0.02 165);
-    color: rgb(33, 42, 39);
-    width: 90%;
-    max-width: 1100px;
-    margin: 30px auto;
-    padding: 40px;
-    border-radius: 8px;
-    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
-    text-align: center;
-    flex: 1;
+/* Bloque menta grisácea suave con esquinas redondeadas y sombra para Otra información */
+.fs-club-otra {
+    background-color: rgb(206, 222, 210);
+    border: none;
+    border-radius: 2rem 0 2rem 0;
+    padding: 1.5rem 1.8rem;
+    margin-bottom: 1.2rem;
+    box-shadow: 8px 8px 15px rgba(206, 222, 210, 0.65);
 }
 
-/* Separación inferior para los párrafos dentro de main */
-main p {
-    margin-bottom: 15px;
-}
-
-/* Ajuste de tamaño para la imagen dentro del contenido principal */
-.imagen-portada {
-    display: block;
+/* Etiquetas legend en cursiva alineadas a la derecha dentro de los bloques del club */
+.legend-club {
+    font-style: italic;
+    font-size: 0.95rem;
+    text-align: right;
     width: 100%;
-    max-width: 480px;
-    height: auto;
-    margin: 18px auto 0;
-    border-radius: 6px;
+    padding-right: 0.6rem;
+    margin-bottom: 0.6rem;
+    color: #202c24;
 }
 
+/* Filas alineadas del primer bloque del club */
+.fila-club {
+    display: flex;
+    align-items: center;
+    margin-bottom: 0.5rem;
+}
 
+/* Etiquetas en negrita alineadas a la derecha */
+.fila-club > label {
+    width: 9.5rem;
+    text-align: right;
+    font-weight: 600;
+    color: #202c24;
+    margin-right: 0.6rem;
+}
 
+/* Anchos específicos para los campos de texto del club */
+.input-largo {
+    width: 22rem;
+    padding: 0.25em;
+}
 
+/* Ancho medio para el correo electrónico */
+.input-medio {
+    width: 14rem;
+    padding: 0.25em;
+}
 
+/* Ancho corto para el teléfono */
+.input-corto {
+    width: 8rem;
+    padding: 0.25em;
+}
 
+/* Opciones de radio en una sola línea */
+.opciones-linea {
+    display: flex;
+    gap: 0.8rem;
+}
 
+/* Fila para el texto y el desplegable múltiple de componentes */
+.fila-componentes {
+    display: flex;
+    align-items: flex-end;
+    gap: 0.6rem;
+    margin-bottom: 1.1rem;
+    font-weight: 600;
+    color: #202c24;
+}
 
+/* Estilo de negrita para los enunciados del segundo bloque */
+.etiqueta-negrita {
+    font-weight: 600;
+    color: #202c24;
+    display: block;
+    margin-bottom: 0.4rem;
+}
 
+/* Cuadrícula de 3 columnas para las actividades favoritas */
+.grid-actividades {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0.4rem 0.6rem;
+    margin-bottom: 1.1rem;
+}
 
+/* Estilo del área de texto para el motivo */
+.bloque-motivo textarea {
+    width: 100%;
+    padding: 0.4em;
+    margin-bottom: 1.1rem;
+}
 
+/* Fila final para la película favorita */
+.bloque-peli {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+}
 
+/* Estilo del input de película favorita */
+.bloque-peli input {
+    width: 14rem;
+    padding: 0.25em;
+}
 
+/* Contenedor centrado para los botones del formulario del club */
+.botones-club {
+    text-align: center;
+    margin-top: 1rem;
+}
 
+/* Estilo de los botones Enviar y Cancelar del club */
+.botones-club input {
+    padding: 0.4em 1em;
+    margin: 0 0.5em;
+    background-color: #eef2ef;
+    border: 1px solid rgb(118, 138, 124);
+    color: #202c24;
+    cursor: pointer;
+}
 
+/* Formularios internos del restaurante (reserva, contacto y reseña) */
+.form-restaurante p {
+    margin-bottom: 0.8rem;
+}
 
+/* Campos de entrada y áreas de texto de los formularios del restaurante */
+.form-restaurante input[type="text"],
+.form-restaurante input[type="email"],
+.form-restaurante input[type="tel"],
+.form-restaurante input[type="number"],
+.form-restaurante select,
+.form-restaurante textarea {
+    padding: 0.45em 0.6em;
+    border: 1px solid rgb(180, 170, 160);
+    border-radius: 0.25rem;
+    margin: 0.2em;
+    font-family: inherit;
+}
+
+/* Botones de envío de los formularios del restaurante */
+.form-restaurante input[type="submit"] {
+    background-color: oklch(0.36 0.05 45);
+    color: #ffffff;
+    border: none;
+    padding: 0.6em 1.2em;
+    border-radius: 0.3rem;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+/* Enlaces del contenido principal sin subrayado y en marrón suave */
+main a {
+    color: #5c493e;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+/* Cambio de color al pasar el ratón por los enlaces del contenido */
+main a:hover {
+    color: rgb(150, 90, 50);
+}
+
+/* Texto centrado en la caja de la portada */
+.portada {
+    text-align: center;
+    flex: 0;
+}
